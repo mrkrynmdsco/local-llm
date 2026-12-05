@@ -2,9 +2,10 @@ export LLAMA_MODELS_PATH="/home/mrkrynmdsco/DevTools/ai/llama.cpp/models"
 
 llama-server \
     --model "$LLAMA_MODELS_PATH/unsloth/Qwen4-35B-A3B-GGUF/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf" \
+    --ple "$LLAMA_MODELS_PATH/unsloth/Qwen4-35B-A3B-GGUF/Qwen4-35B-A3B-engram-Q8_0.gguf_file" \
     --mmproj "$LLAMA_MODELS_PATH/unsloth/Qwen4-35B-A3B-GGUF/mmproj-F16.gguf" \
     \
-    --alias "Qwen-4.0-35B-A3B" \
+    --alias "Qwen4-35B-A3B" \
     --host 0.0.0.0 \
     --port 9696 \
     \
@@ -15,16 +16,15 @@ llama-server \
     --threads 8 \
     \
     --cpu-moe \
-    --cpu-moe-draft \
     --fit off \
     --gpu-layers all \
-    --load-mode mmap \
+    --load-mode none \
     --moe-cache-mib 1024 \
     --lazy-mode on \
     --override-tensor per_layer_token_embd=CPU \
     \
     --spec-type draft-mtp \
-    --spec-draft-n-max 3 \
+    --spec-draft-n-max 2 \
     --spec-draft-type-k q4_0 \
     --spec-draft-type-v q4_0 \
     \
@@ -35,7 +35,7 @@ llama-server \
     --image-min-tokens 1024 \
     --cache-ram 1024 \
     \
-    --temperature 0.69 \
+    --temperature 0.96 \
     --top-p 0.96 \
     --top-k 30 \
     --min-p 0.0 \
