@@ -1,0 +1,5 @@
+In this project folder, build a Rust-base TUI snakes game app.
+- Use ratatui, tokio and other Rust crates needed
+- Follow best-practices in Rust development
+- Make the game app exciting and immersive
+- Verify the game's features and functionalities
