@@ -1,4 +1,4 @@
-export LLAMA_MODELS_PATH="/home/mrkrynmdsco/DevTools/ai/llama.cpp/models"
+export LLAMA_MODELS_PATH="/home/mrkrynmdsco/DevTools/ai/models"
 
 llama-server \
     --model "$LLAMA_MODELS_PATH/unsloth/Qwen4-35B-A3B-GGUF/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf" \
@@ -11,20 +11,18 @@ llama-server \
     \
     --ctx-size 131072 \
     --batch-size 4096 \
-    --ubatch-size 512 \
+    --ubatch-size 1024 \
     --parallel 1 \
     --threads 8 \
     \
-    --cpu-moe \
     --fit off \
+    --cpu-moe \
     --gpu-layers all \
     --load-mode none \
-    --moe-cache-mib 1024 \
-    --lazy-mode on \
     --override-tensor per_layer_token_embd=CPU \
     \
     --spec-type draft-mtp \
-    --spec-draft-n-max 2 \
+    --spec-draft-n-max 1 \
     --spec-draft-type-k q4_0 \
     --spec-draft-type-v q4_0 \
     \
@@ -35,7 +33,7 @@ llama-server \
     --image-min-tokens 1024 \
     --cache-ram 1024 \
     \
-    --temperature 0.96 \
+    --temperature 0.69 \
     --top-p 0.96 \
     --top-k 30 \
     --min-p 0.0 \
