@@ -1,6 +1,6 @@
-# agentx
+# Local LLM Inference Setup
 
-**Local LLM Inference Platform** — A unified container-based manager for running [llama.cpp](https://github.com/ggerganov/llama.cpp) servers via Podman, with multi-GPU support, JSON-driven configuration, and a router mode for load-balanced inference.
+A unified container-based manager for running [llama.cpp](https://github.com/ggerganov/llama.cpp) servers via Podman, with multi-GPU support, JSON-driven configuration, and a router mode for load-balanced inference.
 
 > **Goal:** Make it trivial to spin up, manage, and scale local LLM inference across heterogeneous GPU setups — all from a single CLI.
 
