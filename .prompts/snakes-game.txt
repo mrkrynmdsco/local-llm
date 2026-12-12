@@ -1,6 +1,7 @@
 In this project folder, build a Rust-base TUI snakes game app.
 - DO NOT USE SUBAGENT or DO NOT SPAWN CHILD AGENT
+- You may have managed subprocesses, clean-up when done
 - Use ratatui, tokio and other Rust crates needed
 - Follow best-practices in Rust development
-- Make the game app exciting and immersive in a bounded 320x240 pixel grid play area
+- Make the game app exciting and immersive in a bounded 320x240 pixel (40x30 cell) grid play area
 - Verify the game's features and functionalities
